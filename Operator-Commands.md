@@ -16,19 +16,16 @@ Here will be a list of all operator-only commands that the RainBorg accepts, as 
 
 This list will be divided into a few categories: Operation, Setup, Values, Information, and Moderation.
 
-Operation:
-
-$pause
-
-$resume
-
-$adduser
-
-$removeuser
-
-$reset
-
-$dotip
+| Operation | --- | --- |
+| --- | --- | --- |
+| Command | Description | Usage |
+| --- | --- | --- |
+| $pause | Pauses the tip cycle from running | $pause takes no parameters |
+| $resume | Resumes the tip cycle if it is paused | $resume takes no parameters |
+| $adduser | Adds a user to the user pool in the current channel. You may add multiple users using this command. | $adduser @User1 @User2 |
+| $removeuser | Removes a user from the user pool in the current channel. You may remove multiple users using this command. | $removeuser @User1 @User2 |
+| $reset | Empties all current user pools and clears the greylist. | $reset takes no parameters |
+| $dotip | Manually spends the current tip cycle if there is an eligible channel. | $dotip takes no parameters |
 
 Setup:
 
