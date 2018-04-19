@@ -43,11 +43,11 @@ Note that the above commands also accept channel or user IDs accordingly.
 # Informational
 | Command | Usage | Description |
 | --- | --- | --- |
-| $info | $info takes no parameters |  |
-| $blacklist | $blacklist takes no parameters |  |
-| $userpools | $userpools takes no parameters |  |
-| $channels | $channels takes no parameters |  |
-| $operators | $operators takes no parameters |  |
+| $info | $info |  |
+| $blacklist | $blacklist |  |
+| $userpools | $userpools |  |
+| $channels | $channels |  |
+| $operators | $operators |  |
 
 # Moderation
 | Command | Usage | Description |
