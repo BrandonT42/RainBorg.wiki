@@ -1,7 +1,3 @@
-# Description
-
-Here will be a list of all operator-only commands that the RainBorg accepts, as well as a list of current operators.
-
 # Operator List
 
 1. BasedVico
@@ -35,35 +31,27 @@ Here will be a list of all operator-only commands that the RainBorg accepts, as 
 Note that the above commands also accept channel or user IDs accordingly.
 
 # Value Commands
-
-$tipmin
-
-$tipmax
-
-$usermin
-
-$usermax
-
-$waitmin
-
-$waitmax
+| Command | Description | Usage |
+| --- | --- | --- |
+| $tipmin |  | $tipmin 10 |
+| $tipmax |  | $tipmax 100 |
+| $usermin |  | $usermin 3 |
+| $usermax |  | $usermax 5 |
+| $waitmin |  | $waitmin 30000 |
+| $waitmax |  | Waitmax 60000 |
 
 Information:
-
-$info
-
-$blacklist
-
-$userpools
-
-$channels
-
-$operators
+| Command | Description | Usage |
+| --- | --- | --- |
+| $info |  | $info takes no parameters |
+| $blacklist |  | $blacklist takes no parameters |
+| $userpools |  | $userpools takes no parameters |
+| $channels |  | $channels takes no parameters |
+| $operators |  | $operators takes no parameters |
 
 Moderation:
-
-$warn
-
-$exile
-
-$unexile
+| Command | Description | Usage |
+| --- | --- | --- |
+| $warn |  | $warn @User1 @User2 |
+| $exile |  | $exile @User1 @User2 |
+| $unexile |  | $unexile @User1 @User2 |
