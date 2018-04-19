@@ -59,3 +59,5 @@ Note: These commands all DM you their output.
 | $warn | $warn @User1 @User2 | Adds user(s) to greylist for the current tip cycle, and sends them a spam warning with a link to How To Be a Good Turtle. |
 | $exile | $exile @User1 @User2 | Blacklists a user from all future tips from the bot. |
 | $unexile | $unexile @User1 @User2 | Removes a user from the blacklist. |
+
+Note: The above commands all accept user IDs as a parameter as well.
