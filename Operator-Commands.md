@@ -11,11 +11,11 @@
 # Operational Commands
 | Command | Usage | Description |
 | --- | --- | --- |
-| $pause | $pause | Pauses the tip cycle from running |
-| $resume | $resume | Resumes the tip cycle if it is paused |
-| $adduser | $adduser @BasedVico @Ereptor | Adds a user to the user pool in the current channel. You may add multiple users using this command. |
-| $removeuser | $removeuser @BasedVico @Ereptor | Removes a user from the user pool in the current channel. You may remove multiple users using this command. |
-| $reset | $reset | Empties all current user pools and clears the greylist. |
+| $pause | $pause | Pauses the tip cycle from running. |
+| $resume | $resume | Resumes the tip cycle if it is paused. |
+| $adduser | $adduser @BasedVico @Ereptor | Adds user(s) to the user pool in the current channel. |
+| $removeuser | $removeuser @BasedVico @Ereptor | Removes user(s) from the user pool in the current channel. |
+| $reset | $reset | Empties all current user pools and clears the current greylist. |
 | $dotip | $dotip | Manually spends the current tip cycle if there is an eligible channel. |
 
 # Setup Commands
@@ -25,7 +25,7 @@
 | $removechannel | $removechannel #general | Removes a tip-able channel. |
 | $addstatuschannel | $addstatuschannel #raindance | Adds a new status message channel, this is the channel the bot shows its "tut tut" messages on. |
 | $removestatuschannel | $removestatuschannel #raindance | Removes a status message channel. |
-| $addoperator | $addoperator @Menks | Adds a new bot operator. You may add multiple users using this command. |
+| $addoperator | $addoperator @Menks | Adds user(s) as a bot operator. |
 | $removeoperator | $removeoperator @Menks | Removes a bot operator. |
 
 Note that the above commands also accept channel or user IDs accordingly.
@@ -33,25 +33,27 @@ Note that the above commands also accept channel or user IDs accordingly.
 # Value Commands
 | Command | Usage | Description |
 | --- | --- | --- |
-| $tipmin | $tipmin 10 |  |
-| $tipmax | $tipmax 100 |  |
-| $usermin | $usermin 3 |  |
-| $usermax | $usermax 5 |  |
-| $waitmin | $waitmin 30000 |  |
-| $waitmax | Waitmax 60000 |  |
+| $tipmin | $tipmin 10 | Sets the minimum tip size, the bot must have this much in its balance to tip. |
+| $tipmax | $tipmax 100 | Sets the maximum tip size, the bot will always tip the max amount when possible. |
+| $usermin | $usermin 3 | Sets the minimum number of users the bot must see active in a channel to consider it eligible. |
+| $usermax | $usermax 5 | Sets the maximum number of users the bot will tip. If the channel has more active users than this number, it will tip the ones that were active last at the time of tipping. |
+| $waitmin | $waitmin 30000 | The minimum time the bot will wait until the next tip is sent. |
+| $waitmax | Waitmax 60000 | The maximum time the bot will wait until the next tip is sent. |
+Note: Wait time is randomized between waitmin and waitmax to keep it from being predictable.
 
 # Informational
 | Command | Usage | Description |
 | --- | --- | --- |
-| $info | $info |  |
-| $blacklist | $blacklist |  |
-| $userpools | $userpools |  |
-| $channels | $channels |  |
-| $operators | $operators |  |
+| $info | $info | Displays all assignable bot values as well as a few other statistics, such as total amount tipped, time of next tip, total tips sent, average tip size, etc. |
+| $blacklist | $blacklist | Shows all blacklisted and greylisted users. |
+| $userpools | $userpools | Lists all users in the current user pool for each channel. |
+| $channels | $channels | Lists all tip-able channels, as well as their randomization weight. |
+| $operators | $operators | Lists all bot operators. |
+Note: These commands all DM you their output.
 
 # Moderation
 | Command | Usage | Description |
 | --- | --- | --- |
-| $warn | $warn @User1 @User2 |  |
-| $exile | $exile @User1 @User2 |  |
-| $unexile | $unexile @User1 @User2 |  |
+| $warn | $warn @User1 @User2 | Adds user(s) to greylist for the current tip cycle, and sends them a spam warning with a link to How To Be a Good Turtle. |
+| $exile | $exile @User1 @User2 | Blacklists a user from all future tips from the bot. |
+| $unexile | $unexile @User1 @User2 | Removes a user from the blacklist. |
