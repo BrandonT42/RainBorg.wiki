@@ -31,9 +31,10 @@ Here will be a list of all operator-only commands that the RainBorg accepts, as 
 | $removestatuschannel | Removes a status message channel. | $removestatuschannel #raindance |
 | $addoperator | Adds a new bot operator. You may add multiple users using this command. | $addoperator @Menks |
 | $removeoperator | Removes a bot operator. | $removeoperator @Menks |
+
 Note that the above commands also accept channel or user IDs accordingly.
 
-Values:
+# Value Commands
 
 $tipmin
 
