@@ -39,6 +39,7 @@ Note that the above commands also accept channel or user IDs accordingly.
 | $usermax | $usermax 5 | Sets the maximum number of users the bot will tip. If the channel has more active users than this number, it will tip the ones that were active last at the time of tipping. |
 | $waitmin | $waitmin 30000 | The minimum time the bot will wait until the next tip is sent. |
 | $waitmax | Waitmax 60000 | The maximum time the bot will wait until the next tip is sent. |
+
 Note: Wait time is randomized between waitmin and waitmax to keep it from being predictable.
 
 # Informational
@@ -49,6 +50,7 @@ Note: Wait time is randomized between waitmin and waitmax to keep it from being 
 | $userpools | $userpools | Lists all users in the current user pool for each channel. |
 | $channels | $channels | Lists all tip-able channels, as well as their randomization weight. |
 | $operators | $operators | Lists all bot operators. |
+
 Note: These commands all DM you their output.
 
 # Moderation
