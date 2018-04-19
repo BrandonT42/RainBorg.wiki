@@ -12,14 +12,8 @@ Here will be a list of all operator-only commands that the RainBorg accepts, as 
 6. Zpalmtree
 7. Nnamon
 
-# Command List
-
-This list will be divided into a few categories: Operation, Setup, Values, Information, and Moderation.
-
-| Operation | --- | --- |
-| --- | --- | --- |
+# Operational Commands
 | Command | Description | Usage |
-| --- | --- | --- |
 | $pause | Pauses the tip cycle from running | $pause takes no parameters |
 | $resume | Resumes the tip cycle if it is paused | $resume takes no parameters |
 | $adduser | Adds a user to the user pool in the current channel. You may add multiple users using this command. | $adduser @User1 @User2 |
