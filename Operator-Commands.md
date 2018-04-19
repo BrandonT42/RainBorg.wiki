@@ -49,7 +49,7 @@ Note that the above commands also accept channel or user IDs accordingly.
 | $channels |  | $channels takes no parameters |
 | $operators |  | $operators takes no parameters |
 
-Moderation:
+# Moderation
 | Command | Description | Usage |
 | --- | --- | --- |
 | $warn |  | $warn @User1 @User2 |
