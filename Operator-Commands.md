@@ -9,14 +9,14 @@
 7. Nnamon
 
 # Operational Commands
-| Command | Description | Usage |
+| Command | Usage | Description |
 | --- | --- | --- |
-| $pause | Pauses the tip cycle from running | $pause takes no parameters |
-| $resume | Resumes the tip cycle if it is paused | $resume takes no parameters |
-| $adduser | Adds a user to the user pool in the current channel. You may add multiple users using this command. | $adduser @BasedVico @Ereptor |
-| $removeuser | Removes a user from the user pool in the current channel. You may remove multiple users using this command. | $removeuser @BasedVico @Ereptor |
-| $reset | Empties all current user pools and clears the greylist. | $reset takes no parameters |
-| $dotip | Manually spends the current tip cycle if there is an eligible channel. | $dotip takes no parameters |
+| $pause | $pause takes no parameters | Pauses the tip cycle from running |
+| $resume | $resume takes no parameters | Resumes the tip cycle if it is paused |
+| $adduser | $adduser @BasedVico @Ereptor | Adds a user to the user pool in the current channel. You may add multiple users using this command. |
+| $removeuser | $removeuser @BasedVico @Ereptor | Removes a user from the user pool in the current channel. You may remove multiple users using this command. |
+| $reset | $reset takes no parameters | Empties all current user pools and clears the greylist. |
+| $dotip | $dotip takes no parameters | Manually spends the current tip cycle if there is an eligible channel. |
 
 # Setup Commands
 | Command | Description | Usage |
