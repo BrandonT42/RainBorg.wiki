@@ -28,7 +28,7 @@
 | $addoperator | $addoperator @Menks | Adds user(s) as a bot operator. |
 | $removeoperator | $removeoperator @Menks | Removes a bot operator. |
 
-Note that the above commands also accept channel or user IDs accordingly.
+Note: The above commands also accept channel or user IDs accordingly.
 
 # Value Commands
 | Command | Usage | Description |
@@ -60,4 +60,4 @@ Note: These commands all DM you their output.
 | $exile | $exile @User1 @User2 | Blacklists a user from all future tips from the bot. |
 | $unexile | $unexile @User1 @User2 | Removes a user from the blacklist. |
 
-Note: The above commands all accept user IDs as a parameter as well.
+Note: The above commands all also accept user IDs.
