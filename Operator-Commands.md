@@ -40,7 +40,7 @@ Note that the above commands also accept channel or user IDs accordingly.
 | $waitmin |  | $waitmin 30000 |
 | $waitmax |  | Waitmax 60000 |
 
-Information:
+# Informational
 | Command | Description | Usage |
 | --- | --- | --- |
 | $info |  | $info takes no parameters |
