@@ -1,4 +1,5 @@
 #Public Commands
+
 | Command | Usage | Description |
 | --- | --- | --- |
 | $help | $help | DMs a list of commands as well as a link to the TurtleCoin wiki article about using RainBorg. |
