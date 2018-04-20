@@ -42,7 +42,7 @@ Note: The above commands also accept channel or user IDs accordingly.
 
 Note: Wait time is randomized between waitmin and waitmax to keep it from being predictable.
 
-# Informational
+# Informational Commands
 | Command | Usage | Description |
 | --- | --- | --- |
 | $info | $info | Displays all assignable bot values as well as a few other statistics, such as amount needed for next tip, time of next tip, number of operators, etc. |
@@ -54,7 +54,7 @@ Note: Wait time is randomized between waitmin and waitmax to keep it from being 
 
 Note: These commands all DM you their output.
 
-# Moderation
+# Moderation Commands
 | Command | Usage | Description |
 | --- | --- | --- |
 | $warn | $warn @BasedVico @Fexra | Adds user(s) to greylist for the current tip cycle, and sends them a spam warning with a link to How To Be a Good Turtle. |
