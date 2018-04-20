@@ -33,12 +33,13 @@ Note: The above commands also accept channel or user IDs accordingly.
 # Value Commands
 | Command | Usage | Description |
 | --- | --- | --- |
-| $tipmin | $tipmin 10 | Sets the minimum tip size, the bot must have this much in its balance to tip. |
-| $tipmax | $tipmax 100 | Sets the maximum tip size, the bot will always tip the max amount when possible. |
+| $tipmin | $tipmin 10 | Sets the minimum tip size, the bot must have this much in its balance to tip. Amount is in TRTL. |
+| $tipmax | $tipmax 100 | Sets the maximum tip size, the bot will always tip the max amount when possible. Amount is in TRTL. |
 | $usermin | $usermin 3 | Sets the minimum number of users the bot must see active in a channel to consider it eligible. |
 | $usermax | $usermax 5 | Sets the maximum number of users the bot will tip. If the channel has more active users than this number, it will tip the ones that were active last at the time of tipping. |
-| $waitmin | $waitmin 30000 | The minimum time the bot will wait until the next tip is sent. |
-| $waitmax | Waitmax 60000 | The maximum time the bot will wait until the next tip is sent. |
+| $waitmin | $waitmin 30000 | The minimum time the bot will wait until the next tip is sent. Amount is in milliseconds. |
+| $waitmax | $waitmax 60000 | The maximum time the bot will wait until the next tip is sent. Amount is in milliseconds. |
+| $timeout | $timeout 30000 | The timeout period since a user's last message, once their last message is older than this value, they are removed from the user pool for the channel the message was sent on. Amount is in milliseconds. |
 
 Note: Wait time is randomized between waitmin and waitmax to keep it from being predictable.
 
