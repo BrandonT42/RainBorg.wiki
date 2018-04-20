@@ -45,11 +45,12 @@ Note: Wait time is randomized between waitmin and waitmax to keep it from being 
 # Informational
 | Command | Usage | Description |
 | --- | --- | --- |
-| $info | $info | Displays all assignable bot values as well as a few other statistics, such as total amount tipped, time of next tip, total tips sent, average tip size, etc. |
+| $info | $info | Displays all assignable bot values as well as a few other statistics, such as amount needed for next tip, time of next tip, number of operators, etc. |
 | $blacklist | $blacklist | Shows all blacklisted and greylisted users. |
 | $userpools | $userpools | Lists all users in the current user pool for each channel. |
 | $channels | $channels | Lists all tip-able channels, as well as their randomization weight. |
 | $operators | $operators | Lists all bot operators. |
+| $stats | $stats 388915017963143169 | Lists tracked statistics for a specific channel or user using the specified ID. Leave blank to view global statistics. |
 
 Note: These commands all DM you their output.
 
