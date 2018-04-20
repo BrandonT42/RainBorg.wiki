@@ -1,4 +1,4 @@
-#Public Commands
+# Public Commands
 
 | Command | Usage | Description |
 | --- | --- | --- |
