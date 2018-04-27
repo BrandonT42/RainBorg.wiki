@@ -37,9 +37,9 @@ Note: The above commands also accept channel or user IDs accordingly.
 | $tipmax | $tipmax 100 | Sets the maximum tip size, the bot will always tip the max amount when possible. Amount is in TRTL. |
 | $usermin | $usermin 3 | Sets the minimum number of users the bot must see active in a channel to consider it eligible. |
 | $usermax | $usermax 5 | Sets the maximum number of users the bot will tip. If the channel has more active users than this number, it will tip the ones that were active last at the time of tipping. |
-| $waitmin | $waitmin 30000 | The minimum time (in milliseconds) the bot will wait until the next tip is sent. |
-| $waitmax | $waitmax 60000 | The maximum time (in milliseconds) the bot will wait until the next tip is sent. |
-| $timeout | $timeout 30000 | The timeout period (in milliseconds) since a user's last message - once their last message is older than this value, they are removed from the user pool for the channel the message was sent on. |
+| $waitmin | $waitmin 1800 | The minimum time (in seconds) the bot will wait until the next tip is sent. |
+| $waitmax | $waitmax 3600 | The maximum time (in seconds) the bot will wait until the next tip is sent. |
+| $timeout | $timeout 1200 | The timeout period (in seconds) since a user's last message - once their last message is older than this value, they are removed from the user pool for the channel the message was sent on. |
 | $accountage | $accountage 3 | The minimum age an account must be (in hours) to receive tips from the bot. |
 
 Note: Wait time is randomized between waitmin and waitmax to keep it from being predictable.
@@ -60,7 +60,7 @@ Note: These commands all DM you their output.
 | Command | Usage | Description |
 | --- | --- | --- |
 | $warn | $warn @BasedVico @Fexra | Adds user(s) to greylist for the current tip cycle, and sends them a spam warning with a link to How To Be a Good Turtle. |
-| $exile | $exile @BasedVico @Fexra | Blacklists a user from all future tips from the bot. |
+| $exile | $exile @BasedVico Reason | Blacklists a user from all future tips, with an optional reason only viewable with $blacklist. |
 | $unexile | $unexile @BasedVico @Fexra | Removes a user from the blacklist. |
 
 Note: The above commands all also accept user IDs.
